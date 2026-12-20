@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Utsav Boriya · Video Editor</title>
+<meta name="claude:search" content="A video editor's portfolio website styled like the Adobe Premiere Pro workspace, with a program monitor hero, a project bin of work categories, an animated editing timeline of skills, service presets with starting rates, and an export-style contact panel. Dark editing-software look with timecode, tracks, clips and a moving playhead. Also called a showreel site or editor portfolio.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700;800&family=Source+Code+Pro:wght@500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#161616;--panel:#1f1f1f;--panel2:#262626;--line:#343434;--ink:#e8e8e8;--mute:#9a9a9a;--pr:#9999ff;--prdeep:#00005b;--blue:#2d8ceb;--vio:#8f83e0;--iris:#5f74d8;--mango:#e2a03f;--cer:#3fb6c9;--aud:#4fa35a;--mono:"Source Code Pro",ui-monospace,monospace}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+h1,h2,h3{line-height:1.05;margin:0}
+.wrap{max-width:1240px;margin:0 auto;padding:0 16px}
+.pnl{background:var(--panel);border:1px solid var(--line);border-radius:6px;overflow:hidden}
+.tab{display:flex;gap:2px;background:#1a1a1a;border-bottom:1px solid var(--line);font-size:13px;color:var(--mute)}
+.tab span{padding:7px 12px}.tab span.on{color:var(--ink);background:var(--panel);box-shadow:inset 0 2px var(--blue)}
+.tc{font-family:var(--mono);color:var(--blue);font-weight:600}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.top{position:sticky;top:0;z-index:20;background:#121212;border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;gap:18px;height:52px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:700;text-decoration:none;white-space:nowrap}
+.pr{width:32px;height:32px;border-radius:7px;background:var(--prdeep);border:2px solid var(--pr);color:var(--pr);display:grid;place-items:center;font-weight:800;font-size:15px;flex:none}
+.ws{display:flex;gap:2px;overflow-x:auto;margin-left:auto;scrollbar-width:none}
+.ws a{padding:8px 12px;font-size:15px;color:var(--mute);text-decoration:none;border-radius:4px;white-space:nowrap}
+.ws a:hover,.ws a:focus-visible{color:var(--ink);background:var(--panel2)}
+.ws a.cta{color:#fff;background:var(--blue)}
+@media(max-width:640px){.logo b{display:none}.ws a{padding:8px 8px;font-size:14px}}
+</style>
+<header class="top"><div class="wrap">
+  <a class="logo" href="#top"><span class="pr">Ub</span><b>Utsav Boriya</b></a>
+  <nav class="ws" aria-label="Sections">
+    <a href="#work">Work</a><a href="#services">Services</a><a href="#process">Process</a><a href="#about">About</a><a class="cta" href="#contact">Hire me</a>
+  </nav>
+</div></header>
+
+<style>
+.hero{padding:20px 0 28px}
+.grid{display:grid;grid-template-columns:240px minmax(0,1fr) 260px;gap:10px}
+.bin ul{list-style:none;margin:0;padding:8px}
+.bin li{display:flex;align-items:center;gap:10px;padding:7px 8px;border-radius:4px;font-size:15px}
+.bin li:hover{background:var(--panel2)}
+.bin i{width:14px;height:11px;border-radius:2px;flex:none}
+.bin small{margin-left:auto;color:var(--mute);font-family:var(--mono);font-size:13px}
+.mon{display:flex;flex-direction:column}
+.screen{position:relative;flex:1;min-height:420px;background:#050505;display:grid;place-items:center;overflow:hidden;margin:10px;border-radius:3px}
+.safe{position:absolute;inset:8% 6%;border:1px dashed #ffffff22;pointer-events:none}
+.frame{position:relative;text-align:center;padding:24px}
+.frame .k{display:inline-block;background:var(--pr);color:var(--prdeep);font-weight:800;padding:2px 10px;border-radius:3px;font-size:15px;margin-bottom:16px}
+.frame h1{font-size:clamp(34px,5.4vw,58px);font-weight:800;letter-spacing:-.5px}
+.frame h1 em{font-style:normal;color:var(--pr)}
+.frame p{color:#c9c9c9;font-size:18px;max-width:34ch;margin:16px auto 0}
+.btns{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:22px}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 18px;border-radius:5px;font-weight:700;text-decoration:none;border:1px solid var(--line);background:var(--panel2)}
+.btn.p{background:var(--blue);border-color:var(--blue);color:#fff}
+.btn:hover{filter:brightness(1.15)}
+.orb{position:absolute;border-radius:50%;filter:blur(40px);opacity:.55;animation:drift 9s ease-in-out infinite alternate}
+.o1{width:260px;height:260px;background:#3a2fb0;left:-60px;top:-40px}
+.o2{width:220px;height:220px;background:#0e4f8f;right:-40px;bottom:-60px;animation-delay:-4s}
+@keyframes drift{to{transform:translate(40px,30px) scale(1.15)}}
+.trans{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:6px 14px 12px;font-size:14px;color:var(--mute)}
+.ctl{display:flex;gap:16px;font-size:16px;color:#cfcfcf}
+.fx{padding:12px 14px;font-size:15px}
+.fx h3{font-size:14px;color:var(--mute);font-weight:600;margin:6px 0 10px}
+.row{display:flex;justify-content:space-between;gap:8px;padding:6px 0;border-bottom:1px solid #2c2c2c}
+.row b{color:var(--blue);font-family:var(--mono);font-weight:600}
+.meter{height:6px;border-radius:3px;background:#333;margin:4px 0 10px;overflow:hidden}
+.meter i{display:block;height:100%;background:linear-gradient(90deg,var(--aud),#c9d24a)}
+@media(max-width:980px){.grid{grid-template-columns:minmax(0,1fr)}.bin,.fx{order:2}.screen{min-height:380px}}
+</style>
+<section class="hero" id="top"><div class="wrap grid">
+  <div class="pnl bin">
+    <div class="tab"><span class="on">Project: Portfolio</span><span>Media</span></div>
+    <ul>
+      <li><i style="background:var(--vio)"></i>Reels &amp; Shorts<small>9:16</small></li>
+      <li><i style="background:var(--iris)"></i>Talking-head<small>9:16</small></li>
+      <li><i style="background:var(--mango)"></i>Fashion &amp; outfit<small>beat</small></li>
+      <li><i style="background:#d46a8a"></i>Food &amp; cafés<small>9:16</small></li>
+      <li><i style="background:var(--cer)"></i>Real estate &amp; interiors<small>9:16</small></li>
+      <li><i style="background:#b38be0"></i>Motion graphics<small>AE</small></li>
+      <li><i style="background:#6fb3e8"></i>AI video ads<small>AI</small></li>
+      <li><i style="background:var(--aud)"></i>YouTube long-form<small>16:9</small></li>
+    </ul>
+  </div>
+
+  <div class="pnl mon">
+    <div class="tab"><span class="on">Program: Utsav_Showreel</span><span>Source</span></div>
+    <div class="screen">
+      <div class="orb o1"></div><div class="orb o2"></div><div class="safe"></div>
+      <div class="frame">
+        <span class="k">Video editor &amp; motion designer</span>
+        <h1>Utsav Boriya.<br><em>Edits that hold the scroll.</em></h1>
+        <p>Reels, shorts, talking-head and YouTube edits with clean captions, beat-sync and premium motion graphics.</p>
+        <div class="btns"><a class="btn p" href="https://drive.google.com/drive/folders/1TLLfN2jcaZ4ZAwG40aYTx7Gz2k6SuNTT">▶ Watch portfolio</a><a class="btn" href="#contact">Hire me</a></div>
+      </div>
+    </div>
+    <div class="trans"><span class="tc" id="tc">00:00:00:00</span><span class="ctl" aria-hidden="true">⏮ ◀ ▶ ▶▶ ⏭</span><span>Fit · Full</span></div>
+  </div>
+
+  <div class="pnl fx">
+    <div class="tab"><span class="on">Effect Controls</span><span>Lumetri</span></div>
+    <h3>Editor properties</h3>
+    <div class="row"><span>Experience</span><b>4 yrs</b></div>
+    <div class="row"><span>Brands edited for</span><b>40+</b></div>
+    <div class="row"><span>Based in</span><b>Rajkot, IN</b></div>
+    <div class="row"><span>Works</span><b>Remote</b></div>
+    <h3 style="margin-top:16px">Strength</h3>
+    <div>Hooks &amp; pacing</div><div class="meter"><i style="width:94%"></i></div>
+    <div>Captions &amp; typography</div><div class="meter"><i style="width:92%"></i></div>
+    <div>Motion graphics</div><div class="meter"><i style="width:88%"></i></div>
+    <div>Sound design</div><div class="meter"><i style="width:86%"></i></div>
+  </div>
+</div></section>
+
+<style>
+.tl{margin:0 0 56px}
+.tlhead{display:flex;justify-content:space-between;align-items:center;padding:8px 14px;font-size:14px;color:var(--mute);border-bottom:1px solid var(--line)}
+.tlbody{position:relative;padding:0 0 10px}
+.ruler{height:26px;margin-left:64px;border-bottom:1px solid var(--line);background:repeating-linear-gradient(90deg,#555 0 1px,transparent 1px 10%),repeating-linear-gradient(90deg,#3a3a3a 0 1px,transparent 1px 2%);background-size:100% 10px,100% 6px;background-repeat:no-repeat;background-position:bottom,bottom}
+.trk{display:flex;align-items:center;height:42px;border-bottom:1px solid #262626}
+.trk>b{width:64px;flex:none;font:600 13px var(--mono);color:var(--mute);padding-left:12px}
+.lane{position:relative;flex:1;height:32px}
+.clip{position:absolute;top:0;height:100%;border-radius:3px;padding:0 8px;font-size:13px;font-weight:600;color:#111;display:flex;align-items:center;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;border-top:2px solid #ffffff55}
+.au .clip{color:#e9f5ea;background:#2f6a37 !important;border-top-color:#6fd07b}
+.au .clip::after{content:"";position:absolute;inset:6px 6px;background:repeating-linear-gradient(90deg,#8de39880 0 2px,transparent 2px 5px);mask:linear-gradient(transparent 20%,#000 50%,transparent 80%);opacity:.6}
+.ph{position:absolute;top:0;bottom:0;left:64px;width:2px;background:var(--blue);pointer-events:none}
+.ph::before{content:"";position:absolute;top:0;left:-7px;border:8px solid transparent;border-top:10px solid var(--blue)}
+.cap{font-size:14px;color:var(--mute);margin:10px 2px 0}
+</style>
+<div class="wrap tl">
+  <div class="pnl">
+    <div class="tlhead"><span>Timeline: How I edit a reel</span><span class="tc" id="tc2">00:00:00:00</span></div>
+    <div class="tlbody" id="tlb">
+      <div class="ruler"></div>
+      <div class="trk"><b>V3</b><div class="lane" id="v3"></div></div>
+      <div class="trk"><b>V2</b><div class="lane" id="v2"></div></div>
+      <div class="trk"><b>V1</b><div class="lane" id="v1"></div></div>
+      <div class="trk au"><b>A1</b><div class="lane" id="a1"></div></div>
+      <div class="trk au"><b>A2</b><div class="lane" id="a2"></div></div>
+      <div class="ph" id="ph"></div>
+    </div>
+  </div>
+  <p class="cap">Every reel is built in layers: a strong hook on top, story in the middle, and music kept low under the voice.</p>
+</div>
+
+<style>
+.sec{padding:8px 0 64px}
+.sec h2{font-size:clamp(32px,4.4vw,48px);font-weight:800;margin-bottom:10px}
+.lead{color:#bdbdbd;font-size:18px;max-width:62ch;margin:0 0 28px}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:14px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:6px;overflow:hidden;text-decoration:none;display:flex;flex-direction:column;transition:transform .2s,border-color .2s}
+.card:hover{transform:translateY(-3px);border-color:var(--pr)}
+.thumb{position:relative;aspect-ratio:16/10;display:grid;place-items:center}
+.thumb svg{width:44%;height:auto;opacity:.95}
+.thumb .d{position:absolute;right:8px;bottom:8px;background:#000a;font:600 12px var(--mono);padding:2px 6px;border-radius:3px}
+.card div.t{padding:12px 14px 14px}
+.card h3{font-size:19px;margin-bottom:4px}
+.card p{margin:0;color:var(--mute);font-size:15px}
+.more{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+</style>
+<section class="sec" id="work"><div class="wrap">
+  <h2>Work bins</h2>
+  <p class="lead">Edits across fashion, food, real estate, D2C, doctors and coaches. Open a bin to watch the full portfolio on Google Drive.</p>
+  <div class="cards" id="cards"></div>
+  <div class="more">
+    <a class="btn p" href="https://drive.google.com/drive/folders/1TLLfN2jcaZ4ZAwG40aYTx7Gz2k6SuNTT">▶ Portfolio folder 1</a>
+    <a class="btn" href="https://drive.google.com/drive/folders/1pXZjRdOakXRATmTwKntrG2wF0PbPlhDm?usp=sharing">▶ Portfolio folder 2</a>
+  </div>
+</div></section>
+
+<style>
+.exp{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:14px}
+.list .it{display:flex;gap:14px;padding:16px;border-bottom:1px solid var(--line)}
+.list .it:last-child{border:0}
+.ar{flex:none;width:40px;border:2px solid var(--pr);border-radius:4px;display:grid;place-items:center;font:600 11px var(--mono);color:var(--pr)}
+.ar.v{height:58px}.ar.h{height:28px;width:50px;align-self:center}
+.list h3{font-size:19px;margin-bottom:2px}
+.list p{margin:0;color:var(--mute);font-size:15px}
+.rate{padding:16px}
+.rate .r{display:flex;justify-content:space-between;align-items:baseline;gap:10px;padding:14px 0;border-bottom:1px solid var(--line)}
+.rate .r:last-of-type{border:0}
+.rate .r span{font-size:16px}.rate .r small{display:block;color:var(--mute);font-size:14px}
+.rate .r b{font-size:26px;font-weight:800;white-space:nowrap}
+.rate .r.best b{color:var(--pr)}
+.note{font-size:14px;color:var(--mute);margin:8px 0 0}
+@media(max-width:860px){.exp{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="sec" id="services"><div class="wrap">
+  <h2>Export presets</h2>
+  <p class="lead">Pick the format you need. Freelance, part-time or full-time, whichever fits your workflow.</p>
+  <div class="exp">
+    <div class="pnl list">
+      <div class="tab"><span class="on">Services</span></div>
+      <div class="it"><span class="ar v">9:16</span><div><h3>Instagram reels &amp; YouTube shorts</h3><p>Hook in the first 3 seconds, word-by-word captions, beat-synced cuts, SFX.</p></div></div>
+      <div class="it"><span class="ar v">9:16</span><div><h3>Talking-head &amp; doctor content</h3><p>Clean jump cuts, B-roll, one consistent caption style placed away from faces.</p></div></div>
+      <div class="it"><span class="ar h">16:9</span><div><h3>YouTube long-form &amp; interviews</h3><p>Story structure, retention pacing, lower thirds, colour and audio clean-up.</p></div></div>
+      <div class="it"><span class="ar v">AE</span><div><h3>Motion graphics &amp; brand reels</h3><p>Premium kinetic typography and animated graphics in After Effects, never cartoony.</p></div></div>
+      <div class="it"><span class="ar v">AI</span><div><h3>AI video ads</h3><p>Product and concept ads built from AI-generated footage, edited to a script.</p></div></div>
+    </div>
+    <div class="pnl rate">
+      <div class="tab" style="margin:-16px -16px 6px"><span class="on">Starting rates</span></div>
+      <div class="r"><span>Reel / short<small>30–60 seconds</small></span><b>₹900</b></div>
+      <div class="r"><span>Starter package<small>3 reels per week</small></span><b>₹2,700<small>/wk</small></b></div>
+      <div class="r best"><span>Weekly package<small>4 reels per week · best value</small></span><b>₹3,500<small>/wk</small></b></div>
+      <div class="r"><span>Long-form / interview<small>5–10 minutes, quoted per project</small></span><b>₹2,000+</b></div>
+      <p class="note">International clients: rates in USD on request.</p>
+    </div>
+  </div>
+</div></section>
+
+<style>
+.queue .q{display:grid;grid-template-columns:34px minmax(0,1fr) minmax(0,1.3fr);gap:14px;align-items:center;padding:14px 16px;border-bottom:1px solid var(--line)}
+.queue .q:last-child{border:0}
+.queue .n{width:30px;height:30px;border-radius:50%;background:var(--panel2);display:grid;place-items:center;font-weight:700;color:var(--pr)}
+.queue h3{font-size:18px}.queue p{margin:0;color:var(--mute);font-size:15px}
+.bar{height:8px;background:#2e2e2e;border-radius:4px;overflow:hidden;grid-column:2/-1}
+.bar i{display:block;height:100%;width:0;background:var(--blue);transition:width 1.2s ease}
+.queue.go .bar i{width:var(--w)}
+@media(max-width:640px){.queue .q{grid-template-columns:34px minmax(0,1fr)}.queue p{grid-column:2}}
+</style>
+<section class="sec" id="process"><div class="wrap">
+  <h2>Render queue</h2>
+  <p class="lead">A simple process so you always know where your video is.</p>
+  <div class="pnl queue" id="queue">
+    <div class="tab"><span class="on">Queue</span></div>
+  </div>
+</div></section>
+
+<style>
+.ab{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:28px;align-items:start}
+.ab p{font-size:18px;color:#cfcfcf;margin:0 0 14px}
+.tools{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.tool{display:flex;align-items:center;gap:12px;padding:14px;background:var(--panel);border:1px solid var(--line);border-radius:6px;font-weight:600}
+.tool i{width:38px;height:38px;border-radius:7px;display:grid;place-items:center;font-style:normal;font-weight:800;flex:none}
+@media(max-width:860px){.ab{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="sec" id="about"><div class="wrap ab">
+  <div>
+    <h2>About the editor</h2>
+    <p>I'm Utsav, a video editor and motion designer from Rajkot, Gujarat. For 4 years I've edited reels, shorts and long-form videos for 40+ brands and agencies in fashion, food, real estate, D2C, healthcare and coaching.</p>
+    <p>I care about the details clients notice: captions that never cover a face or a product, shots held long enough to read, music that sits under the voice, and motion that looks premium.</p>
+  </div>
+  <div class="tools">
+    <div class="tool"><i style="background:#00005b;color:#9999ff;border:2px solid #9999ff">Pr</i>Premiere Pro</div>
+    <div class="tool"><i style="background:#00005b;color:#d291ff;border:2px solid #d291ff">Ae</i>After Effects</div>
+    <div class="tool"><i style="background:#1d3a24;color:#7ee08c">♪</i>Epidemic Sound</div>
+    <div class="tool"><i style="background:#13314f;color:#7cc0ff">AI</i>Google Flow</div>
+  </div>
+</div></section>
+
+<style>
+.ct{background:linear-gradient(135deg,#17174a,#0d0d1e 60%);border-top:1px solid var(--line);padding:64px 0}
+.ctg{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;align-items:center}
+.ct h2{font-size:clamp(34px,4.8vw,52px);font-weight:800}
+.ct p{color:#cfcfe6;font-size:18px;margin:14px 0 0}
+.dlg .f{display:flex;justify-content:space-between;gap:12px;padding:12px 16px;border-bottom:1px solid var(--line);font-size:15px}
+.dlg .f span{color:var(--mute)}
+.dlg .f a{color:var(--pr);font-weight:600;text-align:right;overflow-wrap:anywhere}
+.dlg .go{padding:16px;display:flex;justify-content:flex-end;gap:10px;flex-wrap:wrap}
+footer{padding:22px 0;font-size:14px;color:var(--mute);border-top:1px solid var(--line)}
+footer .wrap{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+@media(max-width:860px){.ctg{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="ct" id="contact"><div class="wrap ctg">
+  <div>
+    <h2>Ready to export your next video?</h2>
+    <p>Send your footage or a reference reel. I'm happy to do a short test edit before we start.</p>
+  </div>
+  <div class="pnl dlg">
+    <div class="tab"><span class="on">Export Settings</span></div>
+    <div class="f"><span>Instagram</span><a href="https://www.instagram.com/midnightrender.in/">@midnightrender.in</a></div>
+    <div class="f"><span>Portfolio</span><a href="https://drive.google.com/drive/folders/1TLLfN2jcaZ4ZAwG40aYTx7Gz2k6SuNTT">Google Drive folder 1</a></div>
+    <div class="f"><span>More work</span><a href="https://drive.google.com/drive/folders/1pXZjRdOakXRATmTwKntrG2wF0PbPlhDm?usp=sharing">Google Drive folder 2</a></div>
+    <div class="f"><span>Availability</span><b>Freelance · Part-time · Full-time</b></div>
+    <div class="go"><a class="btn" href="#services">View rates</a><a class="btn p" href="https://www.instagram.com/midnightrender.in/">Export ▶ DM me</a></div>
+  </div>
+</div></section>
+<footer><div class="wrap"><span>© 2026 Utsav Boriya · Video Editor &amp; Motion Designer</span><span>Rajkot, India · Working worldwide</span></div></footer>
+
+<script>
+{
+const drive="https://drive.google.com/drive/folders/1TLLfN2jcaZ4ZAwG40aYTx7Gz2k6SuNTT";
+const icon={
+ play:'<svg viewBox="0 0 40 40"><circle cx="20" cy="20" r="18" fill="#0007" stroke="#fff" stroke-width="2"/><path d="M16 12l12 8-12 8z" fill="#fff"/></svg>',
+ face:'<svg viewBox="0 0 40 40"><circle cx="20" cy="15" r="7" fill="#fff"/><path d="M6 36c2-9 8-12 14-12s12 3 14 12z" fill="#fff"/><rect x="9" y="30" width="22" height="4" rx="2" fill="#111"/></svg>',
+ shirt:'<svg viewBox="0 0 40 40"><path d="M13 5l-9 6 4 7 4-2v19h16V16l4 2 4-7-9-6c-1 3-4 5-7 5s-6-2-7-5z" fill="#fff"/></svg>',
+ cup:'<svg viewBox="0 0 40 40"><path d="M7 14h22v8a11 11 0 01-22 0z" fill="#fff"/><path d="M29 16h3a4 4 0 010 8h-3" stroke="#fff" stroke-width="3" fill="none"/><path d="M13 4c-2 3 2 4 0 7M19 4c-2 3 2 4 0 7" stroke="#fff" stroke-width="2" fill="none"/></svg>',
+ home:'<svg viewBox="0 0 40 40"><path d="M5 19L20 6l15 13v15H5z" fill="#fff"/><rect x="16" y="23" width="8" height="11" fill="#111"/></svg>',
+ motion:'<svg viewBox="0 0 40 40"><path d="M4 30C12 30 12 10 20 10s8 20 16 20" stroke="#fff" stroke-width="3" fill="none"/><circle cx="4" cy="30" r="3" fill="#fff"/><circle cx="36" cy="30" r="3" fill="#fff"/><rect x="17" y="7" width="6" height="6" fill="#fff" transform="rotate(45 20 10)"/></svg>',
+ ai:'<svg viewBox="0 0 40 40"><path d="M20 3l4 12 12 5-12 5-4 12-4-12-12-5 12-5z" fill="#fff"/></svg>',
+ yt:'<svg viewBox="0 0 40 40"><rect x="3" y="9" width="34" height="22" rx="6" fill="#fff"/><path d="M17 15l9 5-9 5z" fill="#111"/></svg>'
+};
+const bins=[
+ ["Reels & Shorts","Hooks, captions, beat-sync","play","linear-gradient(135deg,#5a4fd0,#8f83e0)","0:30"],
+ ["Talking-head & doctors","Clinics, surgeons, coaches","face","linear-gradient(135deg,#2d3f9e,#5f74d8)","0:45"],
+ ["Fashion & outfit reels","Clothing and jewellery brands","shirt","linear-gradient(135deg,#b06a14,#e2a03f)","0:20"],
+ ["Food & cafés","Menu launches, restaurants","cup","linear-gradient(135deg,#9c3558,#d46a8a)","0:25"],
+ ["Real estate & interiors","Architects, furniture, venues","home","linear-gradient(135deg,#17707e,#3fb6c9)","0:40"],
+ ["Motion graphics","Kinetic type, brand graphics","motion","linear-gradient(135deg,#5b2d8f,#b38be0)","0:15"],
+ ["AI video ads","Product ads from AI footage","ai","linear-gradient(135deg,#124a7a,#6fb3e8)","0:30"],
+ ["YouTube long-form","Interviews, vlogs, explainers","yt","linear-gradient(135deg,#25602d,#4fa35a)","10:00"]
+];
+document.getElementById("cards").innerHTML=bins.map(b=>`<a class="card" href="${drive}"><div class="thumb" style="background:${b[3]}">${icon[b[2]]}<span class="d">${b[4]}</span></div><div class="t"><h3>${b[0]}</h3><p>${b[1]}</p></div></a>`).join("");
+
+const tracks={
+ v3:[["Hook text",0,14,"#e8e3ff"],["Captions",15,58,"#cfc8ff"],["CTA",80,18,"#e8e3ff"]],
+ v2:[["Motion graphics",8,26,"#b38be0"],["Lower third",40,16,"#d291ff"],["Logo end card",80,18,"#b38be0"]],
+ v1:[["Hook shot",0,12,"#8f83e0"],["Talking head",12,30,"#7f8cdb"],["B-roll",42,14,"#3fb6c9"],["Product",56,24,"#e2a03f"],["Outro",80,18,"#8f83e0"]],
+ a1:[["Voice",0,80,""]],
+ a2:[["Music (kept low)",0,98,""]]
+};
+for(const k in tracks)document.getElementById(k).innerHTML=tracks[k].map(c=>`<div class="clip" style="left:${c[1]}%;width:${c[2]}%;background:${c[3]||"#2f6a37"}">${c[0]}</div>`).join("");
+
+const steps=[["Brief","Footage, script, references and brand style.",100],["Rough cut","Story order, hook and pacing locked.",100],["Polish","Captions, motion graphics, SFX, colour.",85],["Review","Your feedback and revisions.",60],["Export","Final files for Instagram, YouTube or ads.",35]];
+const q=document.getElementById("queue");
+q.insertAdjacentHTML("beforeend",steps.map((s,i)=>`<div class="q"><span class="n">${i+1}</span><h3>${s[0]}</h3><p>${s[1]}</p><div class="bar"><i style="--w:${s[2]}%"></i></div></div>`).join(""));
+const io=new IntersectionObserver(e=>{if(e[0].isIntersecting){q.classList.add("go");io.disconnect()}},{threshold:.3});
+io.observe(q);
+
+const ph=document.getElementById("ph"),tlb=document.getElementById("tlb"),tc=document.getElementById("tc"),tc2=document.getElementById("tc2");
+const still=matchMedia("(prefers-reduced-motion: reduce)").matches;
+const dur=12000,t0=performance.now();
+const fmt=ms=>{const f=Math.floor(ms/1000*25),s=Math.floor(f/25),fr=f%25,p=n=>String(n).padStart(2,"0");return `00:00:${p(s)}:${p(fr)}`};
+function tick(now){
+  const t=still?dur*.4:(now-t0)%dur,w=tlb.clientWidth-64;
+  ph.style.left=(64+w*t/dur)+"px";
+  tc.textContent=tc2.textContent=fmt(t*30/12);
+  if(!still)requestAnimationFrame(tick);
+}
+requestAnimationFrame(tick);
+}
+</script>
+</body>
+</html>
